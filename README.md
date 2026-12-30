@@ -1,6 +1,6 @@
 # Komentář k vyhlášce č. 142/2018 Sb., o náležitostech posouzení vlivu záměru a koncepce na evropsky významné lokality a ptačí oblasti a o náležitostech hodnocení vlivu závažného zásahu na zájmy ochrany přírody a krajiny
 
-Otevřený komentář k vyhlášce č. 142/2018 Sb. — § po §: doslovné znění, výklad, zmocnění a jeho meze, kazuistika, protiargumenty a praktický závěr; naturové posouzení, evropsky významné lokality, ptačí oblasti, hodnocení vlivu závažného zásahu, akcelerační oblasti, kumulativní vlivy, zmírňující opatření, autorizovaná osoba, zákon č. 114/1992 Sb., zákon č. 249/2025 Sb., směrnice 92/43/EHS
+Otevřený komentář k vyhlášce č. 142/2018 Sb. — § po §: doslovné znění, výklad, zmocnění a jeho meze, kazuistika, protiargumenty a praktický závěr; naturové posouzení, evropsky významné lokality, ptačí oblasti, hodnocení vlivu závažného zásahu, akcelerační oblasti, kumulativní vlivy, zmírňující opatření, zákona č. 114/1992, zákona č. 249/2025, směrnice 92/43/EHS
 
 Konsolidované znění: dokument e-Sbírky `SB-2018-00142_2025-12-01`.
 
